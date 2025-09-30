@@ -1,0 +1,72 @@
+
+body {
+	font-family: Arial, sans-serif;
+	margin: 0;
+	padding: 0;
+	background: #615959;
+	color: #222;
+}
+
+nav {
+	background: black;
+	padding: 0.5em 0;
+}
+nav ul {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	justify-content: center;
+	gap: 2em;
+}
+nav ul li a {
+	color: #fff;
+	text-decoration: none;
+	font-weight: bold;
+	padding: 0.5em 1em;
+	border-radius: 4px;
+	transition: background 0.2s;
+}
+nav ul li a.active,
+nav ul li a:hover {
+	background: #005fa3;
+}
+
+main {
+	max-width: 600px;
+	margin: 2em auto;
+	background: #fff;
+	padding: 2em;
+	border-radius: 8px;
+	box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+
+form {
+	display: flex;
+	flex-direction: column;
+	gap: 1em;
+}
+input, textarea {
+	padding: 0.5em;
+	border: 1px solid #ccc;
+	border-radius: 4px;
+	font-size: 1em;
+}
+button {
+	background: #0077cc;
+	color: #fff;
+	border: none;
+	padding: 0.7em 1.5em;
+	border-radius: 4px;
+	font-size: 1em;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+button:hover {
+	background: #005fa3;
+}
+#formMessage {
+	margin-top: 1em;
+	color: green;
+	font-weight: bold;
+}
